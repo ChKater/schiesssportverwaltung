@@ -1,0 +1,112 @@
+L.G. Auflage B 2014 maxWeek=10
+Woche 1: Weidenfließ 1 vs Eichenhöhe 1 854.0:872.0 01.09.2014
+Woche 6: Eichenhöhe 1 vs Weidenfließ 1 0.0:0.0 06.09.2014
+Woche 1: Lindental-Überwasser 2 vs Tannenbrück 3 866.0:868.0 01.09.2014
+Woche 6: Tannenbrück 3 vs Lindental-Überwasser 2 0.0:0.0 06.09.2014
+Woche 2: Weidenfließ 1 vs Birkenau 1 862.0:854.0 02.09.2014
+Woche 7: Birkenau 1 vs Weidenfließ 1 0.0:0.0 07.09.2014
+Woche 2: Lindental-Überwasser 2 vs Eichenhöhe 1 851.0:869.0 02.09.2014
+Woche 7: Eichenhöhe 1 vs Lindental-Überwasser 2 0.0:0.0 07.09.2014
+Woche 3: Birkenau 1 vs Tannenbrück 3 863.0:839.0 03.09.2014
+Woche 8: Tannenbrück 3 vs Birkenau 1 0.0:0.0 08.09.2014
+Woche 3: Lindental-Überwasser 2 vs Weidenfließ 1 859.0:851.0 03.09.2014
+Woche 8: Weidenfließ 1 vs Lindental-Überwasser 2 0.0:0.0 08.09.2014
+Woche 4: Lindental-Überwasser 2 vs Birkenau 1 848.0:866.0 04.09.2014
+Woche 9: Birkenau 1 vs Lindental-Überwasser 2 0.0:0.0 09.09.2014
+Woche 4: Tannenbrück 3 vs Eichenhöhe 1 847.0:878.0 04.09.2014
+Woche 9: Eichenhöhe 1 vs Tannenbrück 3 0.0:0.0 09.09.2014
+Woche 5: Birkenau 1 vs Eichenhöhe 1 0.0:0.0 05.09.2014
+Woche 10: Eichenhöhe 1 vs Birkenau 1 0.0:0.0 
+Woche 5: Tannenbrück 3 vs Weidenfließ 1 0.0:0.0 05.09.2014
+Woche 10: Weidenfließ 1 vs Tannenbrück 3 0.0:0.0 
+table 0
+Eichenhöhe 1 | 3 | 0 | 0 | 2619.0 | 6
+Birkenau 1 | 2 | 1 | 0 | 2583.0 | 4
+Lindental-Überwasser 2 | 1 | 3 | 0 | 3424.0 | 2
+Weidenfließ 1 | 1 | 2 | 0 | 2567.0 | 2
+Tannenbrück 3 | 1 | 2 | 0 | 2554.0 | 2
+table 1
+Eichenhöhe 1 | 1 | 0 | 0 | 872.0 | 2
+Tannenbrück 3 | 1 | 0 | 0 | 868.0 | 2
+Lindental-Überwasser 2 | 0 | 1 | 0 | 866.0 | 0
+Weidenfließ 1 | 0 | 1 | 0 | 854.0 | 0
+table 2
+Eichenhöhe 1 | 2 | 0 | 0 | 1741.0 | 4
+Weidenfließ 1 | 1 | 1 | 0 | 1716.0 | 2
+Tannenbrück 3 | 1 | 0 | 0 | 868.0 | 2
+Lindental-Überwasser 2 | 0 | 2 | 0 | 1717.0 | 0
+Birkenau 1 | 0 | 1 | 0 | 854.0 | 0
+table 3
+Eichenhöhe 1 | 2 | 0 | 0 | 1741.0 | 4
+Lindental-Überwasser 2 | 1 | 2 | 0 | 2576.0 | 2
+Weidenfließ 1 | 1 | 2 | 0 | 2567.0 | 2
+Birkenau 1 | 1 | 1 | 0 | 1717.0 | 2
+Tannenbrück 3 | 1 | 1 | 0 | 1707.0 | 2
+table 4
+Eichenhöhe 1 | 3 | 0 | 0 | 2619.0 | 6
+Birkenau 1 | 2 | 1 | 0 | 2583.0 | 4
+Lindental-Überwasser 2 | 1 | 3 | 0 | 3424.0 | 2
+Weidenfließ 1 | 1 | 2 | 0 | 2567.0 | 2
+Tannenbrück 3 | 1 | 2 | 0 | 2554.0 | 2
+table 5
+Eichenhöhe 1 | 3 | 0 | 0 | 2619.0 | 6
+Birkenau 1 | 2 | 1 | 0 | 2583.0 | 4
+Lindental-Überwasser 2 | 1 | 3 | 0 | 3424.0 | 2
+Weidenfließ 1 | 1 | 2 | 0 | 2567.0 | 2
+Tannenbrück 3 | 1 | 2 | 0 | 2554.0 | 2
+table 6
+Eichenhöhe 1 | 3 | 0 | 0 | 2619.0 | 6
+Birkenau 1 | 2 | 1 | 0 | 2583.0 | 4
+Lindental-Überwasser 2 | 1 | 3 | 0 | 3424.0 | 2
+Weidenfließ 1 | 1 | 2 | 0 | 2567.0 | 2
+Tannenbrück 3 | 1 | 2 | 0 | 2554.0 | 2
+table 7
+Eichenhöhe 1 | 3 | 0 | 0 | 2619.0 | 6
+Birkenau 1 | 2 | 1 | 0 | 2583.0 | 4
+Lindental-Überwasser 2 | 1 | 3 | 0 | 3424.0 | 2
+Weidenfließ 1 | 1 | 2 | 0 | 2567.0 | 2
+Tannenbrück 3 | 1 | 2 | 0 | 2554.0 | 2
+table 8
+Eichenhöhe 1 | 3 | 0 | 0 | 2619.0 | 6
+Birkenau 1 | 2 | 1 | 0 | 2583.0 | 4
+Lindental-Überwasser 2 | 1 | 3 | 0 | 3424.0 | 2
+Weidenfließ 1 | 1 | 2 | 0 | 2567.0 | 2
+Tannenbrück 3 | 1 | 2 | 0 | 2554.0 | 2
+table 9
+Eichenhöhe 1 | 3 | 0 | 0 | 2619.0 | 6
+Birkenau 1 | 2 | 1 | 0 | 2583.0 | 4
+Lindental-Überwasser 2 | 1 | 3 | 0 | 3424.0 | 2
+Weidenfließ 1 | 1 | 2 | 0 | 2567.0 | 2
+Tannenbrück 3 | 1 | 2 | 0 | 2554.0 | 2
+table 10
+Eichenhöhe 1 | 3 | 0 | 0 | 2619.0 | 6
+Birkenau 1 | 2 | 1 | 0 | 2583.0 | 4
+Lindental-Überwasser 2 | 1 | 3 | 0 | 3424.0 | 2
+Weidenfließ 1 | 1 | 2 | 0 | 2567.0 | 2
+Tannenbrück 3 | 1 | 2 | 0 | 2554.0 | 2
+scores 0
+Jörg Lindeer [281.0290.0270.0289.00.00.00.00.00.00.0] Lindental-Überwasser 2 1130.0 282.5
+Änne Lindeer [294.0274.0283.0273.00.00.00.00.00.00.0] Lindental-Überwasser 2 1124.0 281.0
+Jörg Eicheer [297.0296.00.0285.00.00.00.00.00.00.0] Eichenhöhe 1 878.0 292.7
+Änne Birkeer [0.0290.0293.0279.00.00.00.00.00.00.0] Birkenau 1 862.0 287.3
+Änne Eicheer [281.0280.00.0298.00.00.00.00.00.00.0] Eichenhöhe 1 859.0 286.3
+Özlem Birkeer [0.0287.0290.0276.00.00.00.00.00.00.0] Birkenau 1 853.0 284.3
+Jörg Birkeer [0.0277.0280.0295.00.00.00.00.00.00.0] Birkenau 1 852.0 284.0
+Jörg Tanneer [287.00.0286.0279.00.00.00.00.00.00.0] Tannenbrück 3 852.0 284.0
+Änne Weideer [275.0284.0289.00.00.00.00.00.00.00.0] Weidenfließ 1 848.0 282.7
+Özlem Lindeer [291.00.0280.0270.00.00.00.00.00.00.0] Lindental-Überwasser 2 841.0 280.3
+Özlem Weideer [272.0281.0286.00.00.00.00.00.00.00.0] Weidenfließ 1 839.0 279.7
+Jörg Weideer [291.0271.0276.00.00.00.00.00.00.00.0] Weidenfließ 1 838.0 279.3
+Änne Tanneer [271.00.0270.0292.00.00.00.00.00.00.0] Tannenbrück 3 833.0 277.7
+Özlem Eicheer [0.0277.00.0295.00.00.00.00.00.00.0] Eichenhöhe 1 572.0 286.0
+Özlem Tanneer [297.00.00.00.00.00.00.00.00.00.0] Tannenbrück 3 297.0 297.0
+Zusätzlich Lind [275.00.00.00.00.00.00.00.00.00.0] Lindental-Überwasser 2 275.0 275.0
+Zusätzlich Weid [264.00.00.00.00.00.00.00.00.00.0] Weidenfließ 1 264.0 264.0
+scores 1
+Karl-Heinz Lindeer [278.0287.0296.0286.00.00.00.00.00.00.0] Lindental-Überwasser 2 1147.0 286.8
+Karl-Heinz Eicheer [294.0293.00.0282.00.00.00.00.00.00.0] Eichenhöhe 1 869.0 289.7
+Karl-Heinz Weideer [288.0297.0273.00.00.00.00.00.00.00.0] Weidenfließ 1 858.0 286.0
+Karl-Heinz Birkeer [0.0274.0277.0292.00.00.00.00.00.00.0] Birkenau 1 843.0 281.0
+Karl-Heinz Tanneer [284.00.0283.0276.00.00.00.00.00.00.0] Tannenbrück 3 843.0 281.0
+Weiterer Tann [265.00.00.00.00.00.00.00.00.00.0] Tannenbrück 3 265.0 265.0
+Weiterer Eich [254.00.00.00.00.00.00.00.00.00.0] Eichenhöhe 1 254.0 254.0

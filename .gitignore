@@ -1,0 +1,17 @@
+target/
+
+# local data of the application
+/database.db
+/config.properties
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# Python
+__pycache__/

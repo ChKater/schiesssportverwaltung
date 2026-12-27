@@ -1,0 +1,69 @@
+L.G. Auflage A 2014 maxWeek=6
+Woche 1: Birkenau 1 vs Tannenbrück 3 851.0:869.0 01.09.2014
+Woche 4: Tannenbrück 3 vs Birkenau 1 0.0:0.0 04.09.2014
+Woche 1: Lindental-Überwasser 2 vs Eichenhöhe 1 863.0:865.0 01.09.2014
+Woche 4: Eichenhöhe 1 vs Lindental-Überwasser 2 0.0:0.0 04.09.2014
+Woche 2: Lindental-Überwasser 2 vs Birkenau 1 0.0:0.0 02.09.2014
+Woche 5: Birkenau 1 vs Lindental-Überwasser 2 0.0:0.0 05.09.2014
+Woche 2: Tannenbrück 3 vs Eichenhöhe 1 0.0:0.0 02.09.2014
+Woche 5: Eichenhöhe 1 vs Tannenbrück 3 0.0:0.0 05.09.2014
+Woche 3: Birkenau 1 vs Eichenhöhe 1 0.0:0.0 03.09.2014
+Woche 6: Eichenhöhe 1 vs Birkenau 1 0.0:0.0 06.09.2014
+Woche 3: Tannenbrück 3 vs Lindental-Überwasser 2 0.0:0.0 03.09.2014
+Woche 6: Lindental-Überwasser 2 vs Tannenbrück 3 0.0:0.0 06.09.2014
+table 0
+Tannenbrück 3 | 1 | 0 | 0 | 869.0 | 2
+Eichenhöhe 1 | 1 | 0 | 0 | 865.0 | 2
+Lindental-Überwasser 2 | 0 | 1 | 0 | 863.0 | 0
+Birkenau 1 | 0 | 1 | 0 | 851.0 | 0
+table 1
+Tannenbrück 3 | 1 | 0 | 0 | 869.0 | 2
+Eichenhöhe 1 | 1 | 0 | 0 | 865.0 | 2
+Lindental-Überwasser 2 | 0 | 1 | 0 | 863.0 | 0
+Birkenau 1 | 0 | 1 | 0 | 851.0 | 0
+table 2
+Tannenbrück 3 | 1 | 0 | 0 | 869.0 | 2
+Eichenhöhe 1 | 1 | 0 | 0 | 865.0 | 2
+Lindental-Überwasser 2 | 0 | 1 | 0 | 863.0 | 0
+Birkenau 1 | 0 | 1 | 0 | 851.0 | 0
+table 3
+Tannenbrück 3 | 1 | 0 | 0 | 869.0 | 2
+Eichenhöhe 1 | 1 | 0 | 0 | 865.0 | 2
+Lindental-Überwasser 2 | 0 | 1 | 0 | 863.0 | 0
+Birkenau 1 | 0 | 1 | 0 | 851.0 | 0
+table 4
+Tannenbrück 3 | 1 | 0 | 0 | 869.0 | 2
+Eichenhöhe 1 | 1 | 0 | 0 | 865.0 | 2
+Lindental-Überwasser 2 | 0 | 1 | 0 | 863.0 | 0
+Birkenau 1 | 0 | 1 | 0 | 851.0 | 0
+table 5
+Tannenbrück 3 | 1 | 0 | 0 | 869.0 | 2
+Eichenhöhe 1 | 1 | 0 | 0 | 865.0 | 2
+Lindental-Überwasser 2 | 0 | 1 | 0 | 863.0 | 0
+Birkenau 1 | 0 | 1 | 0 | 851.0 | 0
+table 6
+Tannenbrück 3 | 1 | 0 | 0 | 869.0 | 2
+Eichenhöhe 1 | 1 | 0 | 0 | 865.0 | 2
+Lindental-Überwasser 2 | 0 | 1 | 0 | 863.0 | 0
+Birkenau 1 | 0 | 1 | 0 | 851.0 | 0
+scores 0
+Jörg Tanneer [296.00.00.00.00.00.0] Tannenbrück 3 296.0 296.0
+Özlem Eicheer [296.00.00.00.00.00.0] Eichenhöhe 1 296.0 296.0
+Änne Lindeer [293.00.00.00.00.00.0] Lindental-Überwasser 2 293.0 293.0
+Jörg Birkeer [290.00.00.00.00.00.0] Birkenau 1 290.0 290.0
+Özlem Lindeer [290.00.00.00.00.00.0] Lindental-Überwasser 2 290.0 290.0
+Jörg Eicheer [286.00.00.00.00.00.0] Eichenhöhe 1 286.0 286.0
+Jörg Lindeer [280.00.00.00.00.00.0] Lindental-Überwasser 2 280.0 280.0
+Änne Tanneer [280.00.00.00.00.00.0] Tannenbrück 3 280.0 280.0
+Zusätzlich Lind [279.00.00.00.00.00.0] Lindental-Überwasser 2 279.0 279.0
+Änne Birkeer [274.00.00.00.00.00.0] Birkenau 1 274.0 274.0
+Özlem Birkeer [271.00.00.00.00.00.0] Birkenau 1 271.0 271.0
+Änne Eicheer [270.00.00.00.00.00.0] Eichenhöhe 1 270.0 270.0
+Zusätzlich Birk [268.00.00.00.00.00.0] Birkenau 1 268.0 268.0
+scores 1
+Karl-Heinz Tanneer [293.00.00.00.00.00.0] Tannenbrück 3 293.0 293.0
+Karl-Heinz Birkeer [287.00.00.00.00.00.0] Birkenau 1 287.0 287.0
+Karl-Heinz Eicheer [283.00.00.00.00.00.0] Eichenhöhe 1 283.0 283.0
+Karl-Heinz Lindeer [277.00.00.00.00.00.0] Lindental-Überwasser 2 277.0 277.0
+Weiterer Eich [269.00.00.00.00.00.0] Eichenhöhe 1 269.0 269.0
+Weiterer Tann [258.00.00.00.00.00.0] Tannenbrück 3 258.0 258.0
