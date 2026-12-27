@@ -1,0 +1,8 @@
+# Table of contents. It is not part of the Markdown files, so they look right on GitHub as well.
+root: index
+entries:
+  - file: installation
+  - file: daten
+  - file: funktionen
+  - file: wertung
+  - file: probleme

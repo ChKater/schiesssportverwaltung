@@ -1,0 +1,83 @@
+name: Release
+
+# A tag like v2.1.0 creates a GitHub release with installers for all systems.
+# Started manually, the installers are only attached to the workflow run.
+on:
+  push:
+    tags: ["v[0-9]+.[0-9]+.[0-9]+"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-latest, type: DEB, java: temurin }
+          - { os: ubuntu-latest, type: RPM, java: temurin }
+          - { os: windows-latest, type: MSI, java: temurin }
+          # both files would have the same name, so the processor is added
+          - { os: macos-latest, type: DMG, java: temurin, processor: apple-silicon }
+          # Temurin does not provide JDK 27 for Intel Macs
+          - { os: macos-15-intel, type: DMG, java: zulu, processor: intel }
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: ${{ matrix.java }}
+          java-version: 27
+          cache: maven
+      - uses: actions/setup-python@v7
+        with:
+          # for the user guide
+          python-version: "3.14"
+      - name: Install packaging tools
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y fakeroot rpm
+      - name: Create installer
+        env:
+          INSTALLER_TYPE: ${{ matrix.type }}
+        run: |
+          options=(-Ppackage "-Dinstaller.type=$INSTALLER_TYPE")
+          if [[ "$GITHUB_REF_TYPE" == tag ]]; then
+            options+=("-Dapp.version=${GITHUB_REF_NAME#v}")
+          fi
+          ./mvnw -B verify "${options[@]}"
+      - name: Add processor to the file name
+        if: matrix.processor
+        env:
+          PROCESSOR: ${{ matrix.processor }}
+        run: |
+          for file in target/installer/*.dmg; do
+            mv "$file" "${file%.dmg}-$PROCESSOR.dmg"
+          done
+      - uses: actions/upload-artifact@v7
+        with:
+          name: installer-${{ matrix.type }}-${{ matrix.os }}
+          path: target/installer/*
+          if-no-files-found: error
+
+  release:
+    if: github.ref_type == 'tag'
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: installer-*
+          path: installer
+          merge-multiple: true
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh release create "$GITHUB_REF_NAME" installer/* --verify-tag --generate-notes

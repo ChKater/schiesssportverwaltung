@@ -1,0 +1,39 @@
+name: Retry release
+
+# GitHub often has no free Apple Silicon machine and cancels the job after 15 minutes without starting it:
+# https://github.com/actions/runner-images/issues/15291
+# This starts such a job again, at most five times. Jobs that failed for other reasons are not repeated.
+# GitHub only runs this workflow if it is on the main branch.
+on:
+  workflow_run:
+    workflows: [Release]
+    types: [completed]
+
+permissions:
+  actions: write
+  checks: read
+
+jobs:
+  retry:
+    if: github.event.workflow_run.conclusion != 'success' && github.event.workflow_run.run_attempt <= 5
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+        run: |
+          jobs=$(gh api "repos/$GH_REPO/actions/runs/$RUN_ID/jobs?per_page=100")
+          if jq -e 'any(.jobs[]; .conclusion == "failure")' <<< "$jobs" > /dev/null; then
+            echo "A job has really failed, not retrying."
+            exit 0
+          fi
+          for id in $(jq -r '.jobs[] | select(.conclusion == "cancelled" and .runner_id == 0) | .id' <<< "$jobs"); do
+            if gh api "repos/$GH_REPO/check-runs/$id/annotations" -q '.[].message' | grep -q "not acquired by Runner"; then
+              echo "Job $id did not get a machine, starting it again."
+              # also starts the jobs that depend on it, here the publication of the release
+              gh run rerun --job "$id"
+              exit 0
+            fi
+          done
+          echo "No job was waiting for a machine in vain, not retrying."
